@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
-// Lets Wispr Flow paste on GNOME Wayland, where apps can't send keys to other windows.
+// Wispr Flow pastes through this on GNOME Wayland, where apps can't send keys to other windows.
 // gnome-42/ has the same code for GNOME 40 to 44.
 import Clutter from 'gi://Clutter';
 import Gio from 'gi://Gio';
@@ -9,7 +9,7 @@ import St from 'gi://St';
 import {Extension} from 'resource:///org/gnome/shell/extensions/extension.js';
 
 const PATH = '/ai/wispr/Flow/Paste';
-// The copy from extensions.gnome.org runs beside Flow's own, so it takes another name and path.
+// The copy from extensions.gnome.org runs next to Flow's own copy, under another name and path.
 const STORE_UUID = 'wispr-flow-helper@wispr.ai';
 const STORE_PATH = '/ai/wispr/Flow/StoreHelper';
 const VERSION = 2;
@@ -110,7 +110,7 @@ class Paste {
         this._authorized(invocation, reply => this._send(chord, invocation.get_sender(), sent => reply(new GLib.Variant('(b)', [sent]))));
     }
 
-    // Copies the selection. A marker on the clipboard tells "nothing selected" apart, and the old text comes back then.
+    // Copies the selection. A marker on the clipboard shows when nothing was selected, and then the old text goes back.
     CopyAsync(_params, invocation) {
         this._authorized(invocation, reply => {
             const clipboard = St.Clipboard.get_default();
@@ -218,7 +218,7 @@ class Paste {
                     deny('Only Wispr Flow may call this');
                     return;
                 }
-                // disable() ran while the caller was being checked.
+                // disable() can run while we check the caller.
                 if (!this._object) {
                     deny('The extension is disabled');
                     return;
@@ -244,10 +244,10 @@ class Paste {
         });
         this._copies.clear();
         [...this._down].forEach(key => this._edge(key, Clutter.KeyState.RELEASED));
-        // If one of the releases above is lost, disposing the device still makes mutter release the key.
+        // If mutter loses a release above, disposing the device still makes it release the key.
         this._keyboard.run_dispose();
         this._keyboard = null;
-        // The queued steps now only answer their callers with false.
+        // The queued steps now just answer their callers with false.
         this._steps.splice(0).forEach(step => step());
         this._armed = null;
     }
