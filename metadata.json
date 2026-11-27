@@ -1,0 +1,16 @@
+{
+  "uuid": "wispr-flow-paste@wispr.ai",
+  "name": "Wispr Flow",
+  "description": "Lets Wispr Flow paste your dictation into the focused app. It uses the clipboard and presses keys only when the Wispr Flow app asks. Needs the Wispr Flow app.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "url": "https://github.com/simion-wispr/wispr-flow-gnome-extension",
+  "version-name": "2"
+}
