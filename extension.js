@@ -10,8 +10,8 @@ import {Extension} from 'resource:///org/gnome/shell/extensions/extension.js';
 
 const PATH = '/ai/wispr/Flow/Paste';
 // The copy from extensions.gnome.org runs beside Flow's own, so it takes another name and path.
-const STORE_UUID = 'wispr-flow-paste@wispr.ai';
-const STORE_PATH = '/ai/wispr/Flow/StorePaste';
+const STORE_UUID = 'wispr-flow-helper@wispr.ai';
+const STORE_PATH = '/ai/wispr/Flow/StoreHelper';
 const VERSION = 2;
 const HELPER = 'wispr-flow-helper';
 const XML = `<node>

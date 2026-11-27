@@ -1,6 +1,6 @@
 {
-  "uuid": "wispr-flow-paste@wispr.ai",
-  "name": "Wispr Flow Paste",
+  "uuid": "wispr-flow-helper@wispr.ai",
+  "name": "Wispr Flow Helper",
   "description": "Lets the Wispr Flow desktop app for Linux paste your dictation into the focused app on GNOME Wayland. The Linux app is in preview.\n\nIt uses the clipboard and presses keys only when Wispr Flow asks, and does nothing without the app.\n\nInstall Wispr Flow for Linux (preview):\ncurl -fsSL https://dl.wisprflow.com/linux-preview/install.sh | bash",
   "shell-version": [
     "45",
@@ -11,6 +11,6 @@
     "50",
     "51"
   ],
-  "url": "https://github.com/simion-wispr/wispr-flow-gnome-extension",
+  "url": "https://github.com/simion-wispr/wispr-flow-gnome-helper",
   "version-name": "2"
 }
