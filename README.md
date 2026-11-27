@@ -1,6 +1,6 @@
-# Wispr Flow for GNOME Shell
+# Wispr Flow Paste
 
-Lets [Wispr Flow](https://wisprflow.ai) paste your dictation on GNOME Wayland, where apps can't press keys in other windows. It does nothing without the Wispr Flow app.
+Lets the [Wispr Flow](https://wisprflow.ai) desktop app for Linux, in preview, paste your dictation on GNOME Wayland, where apps can't press keys in other windows. It does nothing without the Wispr Flow app.
 
 Install Wispr Flow for Linux (preview):
 
